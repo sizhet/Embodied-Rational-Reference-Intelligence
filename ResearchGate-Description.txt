@@ -1,0 +1,21 @@
+Embodied Rational Reference Intelligence (ERRI)
+
+Self-Generation, Growth, Intervention, and the Mission of Artificial Intelligence in Individual and Collective Intelligence Evolution
+
+Version 0.1.0 | Research snapshot: December 24, 2026
+
+How can individuals and communities act rationally when their intelligence is still developing and action cannot be postponed?
+
+ERRI proposes a research framework in which embodied subjects generate, qualify, and grow rational reference systems through experience, comparison, action, and verification. Six functional responsibilities organize these systems: recognition, evaluation, generation, action, verification, and evolution.
+
+Drawing on Structural Intelligence (SI), ERRI explores Two-Ways CCC, differential trees, residual localization, conditional inheritance, and method learning. Reference Intervention Intelligence (RII) examines how external interventions can enrich or distort a subject’s references. AI-Assisted Reference Intelligence Growth (AIRIG) distinguishes immediate AI-assisted performance from the intelligence that subjects retain and can transfer to new situations.
+
+The project identifies two potentially mutually reinforcing historical opportunities for AI: a productivity revolution and a reference intelligence revolution. The latter concerns expanding opportunities for individuals and communities to understand, question, create, cooperate, and grow their own intelligence. Human re-enlightenment and evolutionary freedom are presented as normative aspirations, not inevitable historical outcomes.
+
+The initial research collection includes twelve papers, six illustrative examples, four engineering specifications, and six proposed MVP investigations. Its hypotheses and comparative advantages remain open to empirical validation.
+
+Researchers, educators, engineers, students, and independent thinkers are invited to contribute observations, counterexamples, reproducible experiments, and reusable methods.
+
+The mission of AI is not merely to make intelligence more powerful, but to make the growth of intelligence more accessible.
+
+Keywords: Structural Intelligence; rational reference systems; reference intervention; AI-assisted learning; collective intelligence; method learning; evolutionary freedom.

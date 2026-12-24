@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use, discuss, or build upon this research, please cite it using the metadata below."
+title: "Embodied Rational Reference Intelligence (ERRI): Self-Generation, Growth, Intervention, and the Mission of Artificial Intelligence in Individual and Collective Intelligence Evolution"
+type: dataset
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+version: "0.1.0"
+abstract: >-
+  Embodied Rational Reference Intelligence (ERRI) investigates how embodied
+  individuals and collectives generate, qualify, apply, and evolve rational
+  reference systems under conditions of developmental boundedness and unavoidable
+  action. It proposes six functional reference responsibilities: recognitive,
+  evaluative, generative, action, verification, and evolutionary reference.
+  Building on Structural Intelligence, the research explores bidirectional
+  comparison, Two-Ways CCC, differential trees, residual-driven growth,
+  conditional inheritance, and method learning. Reference Intervention
+  Intelligence (RII) addresses the qualification of interventions in reference
+  systems, while AI-Assisted Reference Intelligence Growth (AIRIG) distinguishes
+  assisted task performance from the growth of retained subject intelligence.
+  The project proposes six minimum viable research experiments and examines
+  the potential mutual reinforcement of productivity growth and reference
+  intelligence growth. Human re-enlightenment and evolutionary freedom are
+  presented as normative research visions rather than inevitable historical
+  outcomes. The initial release is a conceptual research collection with
+  proposed specifications, illustrative examples, and validation roadmaps;
+  it does not claim completed empirical validation.
+keywords:
+  - Structural Intelligence
+  - Embodied Rational Reference Intelligence
+  - Developmentally Bounded Rational Reference Systems
+  - Reference Self-Generation
+  - Reference Intervention Intelligence
+  - AI-Assisted Reference Intelligence Growth
+  - Two-Ways CCC
+  - Differential Trees
+  - Conditional Inheritance
+  - Minimal Threshold Evolution
+  - Method Evolution and Transfer
+  - Collective Intelligence
+  - Retained Intelligence
+  - Evolutionary Freedom
+  - Human Re-Enlightenment
+# Add repository-code, doi, license, and date-released after confirmation.
+# Add an ORCID only if supplied and verified by the author.
