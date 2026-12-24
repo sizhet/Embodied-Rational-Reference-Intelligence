@@ -300,6 +300,19 @@ Consult [CITATION.cff](CITATION.cff), [Zenodo metadata](.zenodo.json), [Changelo
 
 The applicable reuse terms are those in [LICENSE](LICENSE) in the published repository. No additional license terms are asserted here.
 
+**Authors:** Sizhe Tan & GPT-Obot  
+**Version:** v0.1.0 (research draft)  
+**License:** Apache-2.0
+
+**DOI:** TBD
+
+---
+
+## 📚 DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
 ------------------------------------------------------------------------
 
 *May the growth of intelligence become a more accessible opportunity for individuals, communities and future generations.*
