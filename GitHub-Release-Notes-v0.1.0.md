@@ -6,6 +6,11 @@
 
 Research snapshot: December 24, 2026 · Christmas Eve
 
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
+
+See [Authorship and AI research collaboration](README.md#16-authorship-citation-release-and-license) for roles, accountability, and scope of AI assistance.
+
 > Dedicated to the pioneers, past, present, and future, who have devoted their intelligence to expanding the freedom of others to know, to understand, to question, to create, and to grow.
 
 <figure>
@@ -69,7 +74,7 @@ ERRI uses **human re-enlightenment** to describe a normative aspiration: broader
 
 ## 5. Research assets
 
-The v0.1.0 inventory comprises 56 assets, excluding the locally supplied LICENSE:
+The core v0.1.0 inventory comprises 57 assets, excluding LICENSE, .gitignore and the supplementary DBM-SI series navigation Markdown and PDF:
 
 | Asset family                    |  Count | Responsibility                                                 |
 |---------------------------------|-------:|----------------------------------------------------------------|
@@ -78,10 +83,10 @@ The v0.1.0 inventory comprises 56 assets, excluding the locally supplied LICENSE
 | Specifications                  |      4 | Reference model, comparison, intervention, growth evaluation   |
 | Research documents              |      5 | Principles, hypotheses, baselines, MVPs, open residuals        |
 | Discussions                     |      2 | Intellectual lineage and motivation for sharing                |
-| Figures                         |     10 | Visual research and learning pathways                          |
+| Figures                         |     11 | Visual research and learning pathways                          |
 | Implementation and relay guides |      2 | Proposed engineering and contribution interfaces               |
 | Root and publication assets     |     15 | Navigation, metadata, release and dissemination                |
-| **Total**                       | **56** | 45 text assets, 10 PNG figures, 1 overview PDF                 |
+| **Total**                       | **57** | 45 text assets, 11 PNG figures, 1 overview PDF                 |
 
 See the [research map](RESEARCH-MAP.md), [glossary](GLOSSARY.md), and [figure index](FIGURE-INDEX.md) for detailed navigation. The inventory describes the intended release package; final file presence and consistency must be checked before publication.
 
@@ -123,9 +128,9 @@ This initial research snapshot presents conceptual formulations, proposed struct
 Before publishing this release note, the maintainer should verify:
 
 - All intended assets, relative links, citation metadata, and license terms.
-- Figure 001 against the canonical six responsibilities; Figure 008 against SPEC-002 residual definitions and numerical examples; Figure 009 against the full MET expansion; Figure 010 against the conditional status of the re-enlightenment vision.
+- Fig-000 as the reader-oriented overview; Fig-001, 008, 009 and 010 against the corrected canonical responsibilities, residual definitions, MET terminology and conditional civilizational vision.
 - Figure legibility, consistent dimensions, and the target of less than 300 KB per PNG. Canonical text definitions take precedence over illustrative diagrams.
-- Consistency between CITATION.cff and the Zenodo metadata, including resource classification; rename zenodo.json to .zenodo.json for the intended GitHub integration.
+- Consistency between CITATION.cff and the Zenodo metadata, including resource classification; the committed metadata filename is .zenodo.json. CFF uses dataset for the curated collection; Zenodo uses publication/other. Neither implies completed experimental data.
 - Actual publication date, release tag, and DOI once assigned. No DOI is asserted here.
 
 ## 10. Citation

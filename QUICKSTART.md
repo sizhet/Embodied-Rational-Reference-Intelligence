@@ -4,6 +4,11 @@
 *Self-Generation, Growth, Intervention, and the Mission of Artificial Intelligence in Individual and Collective Intelligence Evolution*  
 Version 0.1.0 · December 24, 2026
 
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
+
+See [Authorship and AI research collaboration](README.md#16-authorship-citation-release-and-license) for roles, accountability, and scope of AI assistance.
+
 ## 1. Start where you are
 
 You do not need to be an AI researcher, a programmer, or a specialist in Structural Intelligence to begin exploring ERRI. Start with a familiar problem: you must make a decision, but you do not yet know everything you would like to know.

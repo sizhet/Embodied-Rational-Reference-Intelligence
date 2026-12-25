@@ -4,6 +4,10 @@ Self-Generation, Growth, Intervention, and the Mission of Artificial Intelligenc
 
 Version 0.1.0 | Research snapshot: December 24, 2026
 
+Human Author and Research Lead: Sizhe Tan
+AI Research Collaborator (acknowledged): GPT-Obot (ChatGPT, OpenAI)
+AI-assisted conceptual development, critical examination, drafting, and visual explanation; final scholarly review and publication responsibility remain with the human author.
+
 How can individuals and communities act rationally when their intelligence is still developing and action cannot be postponed?
 
 ERRI proposes a research framework in which embodied subjects generate, qualify, and grow rational reference systems through experience, comparison, action, and verification. Six functional responsibilities organize these systems: recognition, evaluation, generation, action, verification, and evolution.

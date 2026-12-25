@@ -62,9 +62,16 @@ This document records the evolution of the ERRI research assets, their conceptua
 - Formulated human re-enlightenment as a normative vision of wider opportunities to understand, question, create, verify, and contribute, rather than a prediction of inevitable historical progress.
 - Identified risks from misleading references, concentrated authority, dependency, privacy loss, and reduced agency.
 
+### Pre-release editorial and visual qualification
+
+- Clarified human authorship and acknowledged GPT-Obot (ChatGPT, OpenAI) as the AI research collaborator throughout the reader-facing guides, ResearchGate material and archival description; formal citation authorship remains Sizhe Tan.
+- Added English Fig-000, a reader-oriented overview of the conceptual relationships from embodied existence to the conditional vision of human re-enlightenment.
+- Replaced Fig-001, 008, 009 and 010 with simplified diagrams aligned to the six reference responsibilities, SPEC-002 comparison taxonomy, full MTE/MET expansions, and conditional AI opportunities.
+- Explicitly aligned Apache-2.0 licensing in the two metadata files. DOI and actual release date remain unset pending archival confirmation.
+
 ### Added — Research asset inventory
 
-The initial release plan contains 45 textual assets, 10 figures, and one ResearchGate overview PDF (56 assets, excluding the locally supplied LICENSE). This is the target inventory, not an assertion that every file has been inspected or published.
+The core initial release contains 45 textual assets, 11 figures, and one ResearchGate overview PDF (57 core assets). LICENSE, .gitignore and the two DBM-SI series navigation files are additional repository files. Publication and empirical validation remain separate from asset preparation.
 
 | Asset family                     | Count | Responsibility                                           |
 |----------------------------------|--------------:|----------------------------------------------------------|
@@ -73,10 +80,10 @@ The initial release plan contains 45 textual assets, 10 figures, and one Researc
 | Specifications                   |             4 | Implementation-neutral structural interfaces             |
 | Research documents               |             5 | Principles, hypotheses, baselines, MVPs, open residuals  |
 | Discussions                      |             2 | Intellectual seeds and sharing motivation                |
-| Figures                          |            10 | Visual explanation and research navigation               |
+| Figures                          |            11 | Visual explanation and research navigation               |
 | Implementation and relay READMEs |             2 | Prototype and contribution guidance                      |
 | Root and publication assets      |            15 | Navigation, terminology, metadata, release communication |
-| **Total**                        |        **56** | Initial research snapshot                                |
+| **Total**                        |        **57** | Initial research snapshot                                |
 
 #### Papers
 

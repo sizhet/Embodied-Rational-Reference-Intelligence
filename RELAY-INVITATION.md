@@ -5,6 +5,11 @@
 
 Research relay invitation · v0.1.0 · Christmas Eve, December 24, 2026
 
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
+
+See [Authorship and AI research collaboration](README.md#16-authorship-citation-release-and-license) for roles, accountability, and scope of AI assistance.
+
 > Dedicated to the pioneers, past, present, and future, who have devoted their intelligence to expanding the freedom of others to know, to understand, to question, to create, and to grow.
 
 ## 1. Why We Are Sharing This Research

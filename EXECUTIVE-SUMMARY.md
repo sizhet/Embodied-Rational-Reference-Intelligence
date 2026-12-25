@@ -6,6 +6,11 @@
 
 Version 0.1.0 · December 24, 2026 · Conceptual research and proposed validation roadmap
 
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
+
+See [Authorship and AI research collaboration](README.md#16-authorship-citation-release-and-license) for roles, accountability, and scope of AI assistance.
+
 > The mission of AI is not merely to make intelligence more powerful, but to make the growth of intelligence more accessible.
 
 <figure>

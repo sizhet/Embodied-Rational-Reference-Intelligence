@@ -5,6 +5,11 @@
 
 Version: v0.1.0 \| December 24, 2026 \| Research navigation and proposed dependency map
 
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
+
+See [Authorship and AI research collaboration](README.md#16-authorship-citation-release-and-license) for roles, accountability, and scope of AI assistance.
+
 ## 1. Purpose and reading conventions
 
 This map organizes ERRI as a growing research system rather than a collection of documents. It connects intellectual seeds, conceptual responsibilities, structural representations, candidate algorithms, examples, validation plans and opportunities for independent research. It is intended for readers who wish to understand not only what has been proposed but also what each proposal depends upon and what evidence could change it.

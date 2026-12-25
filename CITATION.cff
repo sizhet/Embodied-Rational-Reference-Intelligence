@@ -6,6 +6,8 @@ authors:
   - family-names: Tan
     given-names: Sizhe
 version: "0.1.0"
+repository-code: "https://github.com/sizhet/Embodied-Rational-Reference-Intelligence"
+license: "Apache-2.0"
 abstract: >-
   Embodied Rational Reference Intelligence (ERRI) investigates how embodied
   individuals and collectives generate, qualify, apply, and evolve rational
@@ -25,6 +27,9 @@ abstract: >-
   outcomes. The initial release is a conceptual research collection with
   proposed specifications, illustrative examples, and validation roadmaps;
   it does not claim completed empirical validation.
+  Developed through human-AI dialogue with GPT-Obot (ChatGPT, OpenAI),
+  acknowledged as an AI research collaborator, not a formal author.
+  Sizhe Tan is responsible for final scholarly review and publication.
 keywords:
   - Structural Intelligence
   - Embodied Rational Reference Intelligence
@@ -41,5 +46,6 @@ keywords:
   - Retained Intelligence
   - Evolutionary Freedom
   - Human Re-Enlightenment
-# Add repository-code, doi, license, and date-released after confirmation.
+# The CFF dataset type represents the curated research asset collection.
+# Add doi and date-released only after confirmation.
 # Add an ORCID only if supplied and verified by the author.

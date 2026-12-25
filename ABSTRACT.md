@@ -4,6 +4,11 @@
 
 **Research Abstract \| v0.1.0 \| December 24, 2026**
 
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
+
+See [Authorship and AI research collaboration](README.md#16-authorship-citation-release-and-license) for roles, accountability, and scope of AI assistance.
+
 ## Abstract
 
 An embodied subject faces three fundamental conditions: the continuity of its existence, the developmental boundedness of its intelligence, and the inescapability of action. Individuals and communities must make consequential decisions even when their knowledge, experience, skills, and available resources remain incomplete. This research proposes Embodied Rational Reference Intelligence (ERRI), a conceptual and engineering framework for investigating how such subjects generate, qualify, use, revise, and grow rational reference systems under these conditions.

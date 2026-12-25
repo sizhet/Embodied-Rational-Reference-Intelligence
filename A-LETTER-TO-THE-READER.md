@@ -3,6 +3,11 @@
 *Embodied Rational Reference Intelligence (ERRI)*  
 *Christmas Eve, December 24, 2026 · v0.1.0*
 
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
+
+See [Authorship and AI research collaboration](README.md#16-authorship-citation-release-and-license) for roles, accountability, and scope of AI assistance.
+
 ## A Christmas Eve Dedication
 
 Dedicated to the pioneers, past, present, and future, who have devoted their intelligence to expanding the freedom of others to know, to understand, to question, to create, and to grow.
