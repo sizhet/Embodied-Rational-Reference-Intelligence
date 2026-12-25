@@ -4,12 +4,17 @@
 
 Research release: v0.1.0 · December 24, 2026
 
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
+
 > Intelligence should not become a privilege that separates those who possess it from those who do not. It should become a growing capability that enables more individuals and communities to understand, act, cooperate, and evolve. The mission of AI is not merely to make intelligence more powerful, but to make the growth of intelligence more accessible.
 
 <figure>
-<img src="figures/Fig-001-ERRI-Overview.png" alt="ERRI overview — conceptual research framework" />
-<figcaption aria-hidden="true">ERRI overview — conceptual research framework</figcaption>
+<img src="figures/Fig-000-ERRI-at-a-Glance.png" alt="ERRI at a glance: embodied existence, developmental limits and unavoidable action motivate self-generated rational reference systems; reference growth and intervention connect to AI’s two potential historical contributions and the conditional vision of human re-enlightenment." />
+<figcaption aria-hidden="true">ERRI at a glance — a conceptual relationship map and conditional research vision</figcaption>
 </figure>
+
+[Detailed ERRI framework (Fig-001)](figures/Fig-001-ERRI-Overview.png) · [Visual research atlas](FIGURE-INDEX.md)
 
 ## 1. A Christmas Eve dedication
 
@@ -95,7 +100,7 @@ The proposed transfer is a structural analogy, not a reduction of human life to 
 
 <figure>
 <img src="figures/Fig-004-From-Physical-Motion-to-Human-Intelligence.png" alt="From physical motion to human intelligence" />
-<figcaption aria-hidden="true">From physical motion to human intelligence</figcaption>
+<figcaption aria-hidden="true">From physical motion to human intelligence — a conditional analogy; physical systems need not be deterministic or fully observable.</figcaption>
 </figure>
 
 Individuals and groups can exchange references and methods, qualify common structures, preserve local differences and jointly investigate unresolved questions. Collective intelligence need not require uniform belief.
@@ -117,7 +122,7 @@ Access to a reference is only the beginning. Comprehension, applicability, verif
 
 <figure>
 <img src="figures/Fig-006-Civilization-as-Reference-Intelligence-Evolution.png" alt="Civilization as reference intelligence evolution" />
-<figcaption aria-hidden="true">Civilization as reference intelligence evolution</figcaption>
+<figcaption aria-hidden="true">Civilization as reference intelligence evolution — illustrative, overlapping historical developments, not a universal chronology.</figcaption>
 </figure>
 
 ## 7. Reference Intervention Intelligence (RII)
@@ -132,7 +137,7 @@ The proposed protocol separates intervention proposal, qualification, scoped aut
 
 <figure>
 <img src="figures/Fig-007-Beneficial-and-Harmful-Reference-Interventions.png" alt="Beneficial and harmful reference interventions" />
-<figcaption aria-hidden="true">Beneficial and harmful reference interventions</figcaption>
+<figcaption aria-hidden="true">Beneficial and harmful reference interventions — potential outcomes, not an exhaustive intervention taxonomy.</figcaption>
 </figure>
 
 ## 8. Structural Intelligence foundations
@@ -205,7 +210,10 @@ See [Quickstart](QUICKSTART.md), [Research map](RESEARCH-MAP.md), [Glossary](GLO
 
 ## 12. Research assets
 
-The v0.1.0 release plan comprises 45 text assets, ten figures and one ResearchGate overview PDF, excluding the license. The following links describe the repository layout; check them against the final release tree.
+The core v0.1.0 collection comprises 45 text assets, eleven figures (the reader-oriented Fig-000 and ten research figures), and one ResearchGate overview PDF: 57 core assets. LICENSE, .gitignore and the two supplementary DBM-SI series navigation files are additional repository files. The following links describe the research collection.
+
+- [ResearchGate overview PDF](ERRI-v0.1.0-ResearchGate-Overview.pdf)
+- [ResearchGate description](ResearchGate-Description.txt)
 
 ### Papers — twelve core studies
 
@@ -292,16 +300,20 @@ A useful contribution can be a life observation, a counterexample, a reproducibl
 
 Share what has grown. Expose what remains unresolved. Lower the threshold for the next contribution without lowering the standard of its qualification.
 
-## 16. Citation, release and license
+## 16. Authorship, citation, release and license
+
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
+
+This research was developed through iterative human–AI dialogue. Sizhe Tan initiated the inquiry, contributed the originating ideas and research direction, and is responsible for the final review, scholarly claims, integrity and publication of the work. GPT-Obot contributed to conceptual expansion, alternative formulations, critical examination, structural synthesis, drafting, visual explanation, and proposed research designs. The AI collaborator is acknowledged for these contributions, but is not a formal bibliographic author or an independently accountable research entity. AI-generated material remains subject to human review and independent verification. This acknowledgment does not imply institutional endorsement by OpenAI.
 
 Suggested citation (provisional): Sizhe Tan (2026). *Embodied Rational Reference Intelligence (ERRI): Self-Generation, Growth, Intervention, and the Mission of Artificial Intelligence in Individual and Collective Intelligence Evolution*. Version 0.1.0.
 
-Consult [CITATION.cff](CITATION.cff), [Zenodo metadata](.zenodo.json), [Changelog](CHANGELOG.md) and [Release notes](GitHub-Release-Notes-v0.1.0.md) for final release information. No DOI is asserted before registration. If the metadata file is renamed to `.zenodo.json` for publication, update the link above accordingly.
+Consult [CITATION.cff](CITATION.cff), [Zenodo metadata](.zenodo.json), [Changelog](CHANGELOG.md) and [Release notes](GitHub-Release-Notes-v0.1.0.md) for final release information. No DOI is asserted before registration.
 
-The applicable reuse terms are those in [LICENSE](LICENSE) in the published repository. No additional license terms are asserted here.
+The applicable reuse terms are those in [LICENSE](LICENSE) (Apache-2.0). No additional license terms are asserted here. The CFF dataset classification describes a curated research collection, not an empirical dataset; Zenodo uses the publication/other archival category.
 
-**Authors:** Sizhe Tan & GPT-Obot  
-**Version:** v0.1.0 (research draft)  
+**Version:** v0.1.0 (conceptual research collection)  
 **License:** Apache-2.0
 
 **DOI:** TBD
