@@ -316,7 +316,7 @@ The applicable reuse terms are those in [LICENSE](LICENSE) (Apache-2.0). No addi
 **Version:** v0.1.0 (conceptual research collection)  
 **License:** Apache-2.0
 
-**DOI:** TBD
+**DOI:** 10.5281/zenodo.25618254
 
 ---
 

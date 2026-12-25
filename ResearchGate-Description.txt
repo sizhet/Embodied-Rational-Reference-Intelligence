@@ -23,3 +23,5 @@ Researchers, educators, engineers, students, and independent thinkers are invite
 The mission of AI is not merely to make intelligence more powerful, but to make the growth of intelligence more accessible.
 
 Keywords: Structural Intelligence; rational reference systems; reference intervention; AI-assisted learning; collective intelligence; method learning; evolutionary freedom.
+
+DOI: 10.5281/zenodo.25618254

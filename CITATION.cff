@@ -47,5 +47,6 @@ keywords:
   - Evolutionary Freedom
   - Human Re-Enlightenment
 # The CFF dataset type represents the curated research asset collection.
-# Add doi and date-released only after confirmation.
 # Add an ORCID only if supplied and verified by the author.
+doi: 10.5281/zenodo.25618254
+
