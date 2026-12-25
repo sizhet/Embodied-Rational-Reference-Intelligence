@@ -48,7 +48,7 @@ A common component can be shared and false. A directional residual can be valuab
 
 ![Two-Ways Reference Residuals and Autonomous Growth](../figures/Fig-008-Two-Ways-Reference-Residuals-and-Autonomous-Growth.png)
 
-*Figure 8. Proposed reciprocal comparison, qualification, conditional inheritance, and verification loop. Planned repository illustration.*
+*Figure 8. Proposed reciprocal comparison, qualification, conditional inheritance, and verification loop. Repository illustration.*
 
 ## 4. Residuals are heterogeneous intelligence objects
 
@@ -204,7 +204,7 @@ This proposal requires comparison with belief revision, truth maintenance, ontol
 
 Open questions include scalable semantic alignment, uncertainty propagation across dependencies, detection of shared falsehoods, qualification under conflicting objectives, and long-term measurement of evolutionary freedom. The proposed tree representation and threshold profile require empirical comparison with alternative architectures.
 
-The planned [SPEC-002](../specs/SPEC-002-Two-Ways-Reference-Comparison-and-Residual-Localization.md) will refine comparison interfaces; [SPEC-003](../specs/SPEC-003-Reference-Intervention-and-Qualification-Protocol.md) will specify qualification; [SPEC-004](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) will refine evaluation. The [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md) will coordinate validation. These relative links anticipate repository assets not yet generated.
+[SPEC-002](../specs/SPEC-002-Two-Ways-Reference-Comparison-and-Residual-Localization.md) will refine comparison interfaces; [SPEC-003](../specs/SPEC-003-Reference-Intervention-and-Qualification-Protocol.md) will specify qualification; [SPEC-004](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) will refine evaluation. The [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md) will coordinate validation. These relative links anticipate repository assets not yet generated.
 
 ## 16. Conclusion
 

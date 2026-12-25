@@ -188,8 +188,8 @@ A reader can try the same approach in a family project, a student group or a sma
 
 - [ERRI-005 — Growing Individual and Collective Rational References](../papers/ERRI-005-Growing-Individual-and-Collective-Rational-References.md)
 - [ERRI-009 — Two-Ways Reference Residuals and Autonomous Reference Growth](../papers/ERRI-009-Two-Ways-Reference-Residuals-and-Autonomous-Reference-Growth.md)
-- [Fig-005 — Individual and Collective Reference Co-Growth](../figures/Fig-005-Individual-and-Collective-Reference-Co-Growth.png) (planned)
-- [SPEC-002 — Two-Ways Reference Comparison and Residual Localization](../specs/SPEC-002-Two-Ways-Reference-Comparison-and-Residual-Localization.md) (planned)
-- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md) (planned)
+- [Fig-005 — Individual and Collective Reference Co-Growth](../figures/Fig-005-Individual-and-Collective-Reference-Co-Growth.png) 
+- [SPEC-002 — Two-Ways Reference Comparison and Residual Localization](../specs/SPEC-002-Two-Ways-Reference-Comparison-and-Residual-Localization.md) 
+- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md) 
 
 *Open research relay: adapt, challenge, test and improve this example. The scenario is fictional and the proposed mechanisms remain subject to validation.*

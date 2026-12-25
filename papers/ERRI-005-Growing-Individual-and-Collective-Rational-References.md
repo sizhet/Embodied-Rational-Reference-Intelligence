@@ -80,7 +80,7 @@ The two directions form a potential reinforcing cycle:
 
 ![Individual and collective reference co-growth](../figures/Fig-005-Individual-and-Collective-Reference-Co-Growth.png)
 
-*Figure 5 (planned). Bidirectional inheritance and qualification connect individual and collective reference growth.*
+*Figure 5. Bidirectional inheritance and qualification connect individual and collective reference growth.*
 
 The loop is not automatically beneficial. It can circulate errors, reward conformity, or amplify dominant assumptions. Independent evidence, meaningful dissent, and revision mechanisms are therefore essential parts of its design.
 
@@ -269,10 +269,10 @@ A mature collective reference should enable people to act together without requi
 ## Research relay and navigation
 
 - Previous: [ERRI-004 — From Physical Motion to Human and Collective Intelligence](ERRI-004-From-Physical-Motion-to-Human-and-Collective-Intelligence.md)
-- Next (planned): [ERRI-006 — Civilization as a History of Reference Growth and Inheritance](ERRI-006-Civilization-as-a-History-of-Reference-Growth-and-Inheritance.md)
-- Companion example (planned): [EX-004 — A Team Growing Its Collective Reference](../examples/EX-004-A-Team-Growing-Its-Collective-Reference.md)
-- Engineering interface (planned): [SPEC-002 — Two-Ways Reference Comparison and Residual Localization](../specs/SPEC-002-Two-Ways-Reference-Comparison-and-Residual-Localization.md)
-- Evaluation (planned): [SPEC-004 — AI-Assisted Reference Growth Evaluation](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md)
-- Open research (planned): [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
+- Next: [ERRI-006 — Civilization as a History of Reference Growth and Inheritance](ERRI-006-Civilization-as-a-History-of-Reference-Growth-and-Inheritance.md)
+- Companion example: [EX-004 — A Team Growing Its Collective Reference](../examples/EX-004-A-Team-Growing-Its-Collective-Reference.md)
+- Engineering interface: [SPEC-002 — Two-Ways Reference Comparison and Residual Localization](../specs/SPEC-002-Two-Ways-Reference-Comparison-and-Residual-Localization.md)
+- Evaluation: [SPEC-004 — AI-Assisted Reference Growth Evaluation](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md)
+- Open research: [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
 *Grow the references that enable us to act together, and preserve the freedom that enables each of us to grow.*

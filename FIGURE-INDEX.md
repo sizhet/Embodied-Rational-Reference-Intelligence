@@ -3,12 +3,12 @@
 **Embodied Rational Reference Intelligence (ERRI)**  
 *Self-Generation, Growth, Intervention, and the Mission of Artificial Intelligence in Individual and Collective Intelligence Evolution*
 
-**Version:** v0.1.0 (planned release)  
+**Version:** v0.1.0  
 **Research date:** December 24, 2026
 
 ## 1. Purpose and reading paths
 
-This atlas connects ten planned figure assets to the research responsibilities of ERRI. It is intended for independent reading, teaching, research navigation and open research relay. The figures are conceptual illustrations, not experimental results. Their descriptions below state the intended interpretation; they are not a certification of the rendered images.
+This atlas connects ten figure assets to the research responsibilities of ERRI. It is intended for independent reading, teaching, research navigation and open research relay. The figures are conceptual illustrations, not experimental results. Their descriptions below state the intended interpretation; they are not a certification of the rendered images.
 
 - **General readers:** Figures 001, 002, 006, 009 and 010, alongside [A Letter to the Reader](A-LETTER-TO-THE-READER.md).
 - **Education and collective intelligence:** Figures 003, 005, 006, 007 and 010, alongside [Executive Summary](EXECUTIVE-SUMMARY.md).

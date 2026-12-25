@@ -189,7 +189,7 @@ ERRI should apply its own principles to its research organization. A new result 
 
 A simple maintenance cycle is: compare the existing research reference with new evidence; localize the residual; generate alternative revisions; qualify them; publish the accepted change with provenance; preserve unresolved alternatives. The same cycle can be applied to the maintenance method itself.
 
-Relevant planned repository entry points include [implementation](../implementation/README.md), [relay](../relay/README.md), and the [relay invitation](../RELAY-INVITATION.md). These relative links should be checked when the full release is assembled.
+Relevant repository entry points include [implementation](../implementation/README.md), [relay](../relay/README.md), and the [relay invitation](../RELAY-INVITATION.md). These relative links should be checked when the full release is assembled.
 
 ## 14. Christmas Eve invitation
 

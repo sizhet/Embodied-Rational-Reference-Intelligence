@@ -226,8 +226,8 @@ Related research assets:
 
 -   [ERRI-003 --- Self-Generation of Rational Reference Systems](../papers/ERRI-003-Self-Generation-of-Rational-Reference-Systems.md)
 -   [ERRI-007 --- Reference Intervention Intelligence](../papers/ERRI-007-Reference-Intervention-Intelligence.md)
--   [SPEC-004 --- AI-Assisted Reference Growth Evaluation](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) (planned)
--   [Fig-002 --- Embodied Existence and Unavoidable Action](../figures/Fig-002-Embodied-Existence-and-Unavoidable-Action.png) (planned)
+-   [SPEC-004 --- AI-Assisted Reference Growth Evaluation](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) 
+-   [Fig-002 --- Embodied Existence and Unavoidable Action](../figures/Fig-002-Embodied-Existence-and-Unavoidable-Action.png) 
 
 ## Closing reflection
 

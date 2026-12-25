@@ -220,7 +220,7 @@ The research program distinguishes foundational propositions, structural hypothe
 | Open questions              | [Open Residuals and Relay](research/OPEN-RESIDUALS-AND-RELAY.md)                                 |
 | Contribution                | [Open Research Relay](relay/README.md)                                                           |
 
-Repository-relative links refer to the planned v0.1.0 collection and should be checked before release.
+Repository-relative links refer to the v0.1.0 collection and should be checked before release.
 
 ## 15. A relay rather than a monument
 

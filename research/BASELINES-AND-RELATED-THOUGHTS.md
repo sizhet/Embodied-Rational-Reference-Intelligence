@@ -149,7 +149,7 @@ The following selected works are established starting points for further reading
 
 ## 14. Research relay and Christmas Eve reflection
 
-Related repository documents: [Guiding Principles](GUIDING-PRINCIPLES-AND-HIGH-WATER-MARKS.md), [Claims and Testable Hypotheses](CLAIMS-AND-TESTABLE-HYPOTHESES.md), [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md), and [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md). The latter two are planned links for the initial release.
+Related repository documents: [Guiding Principles](GUIDING-PRINCIPLES-AND-HIGH-WATER-MARKS.md), [Claims and Testable Hypotheses](CLAIMS-AND-TESTABLE-HYPOTHESES.md), [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md), and [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md). 
 
 The intellectual inheritance of civilization is not a finished reference system. It is a growing collection of achievements, disagreements, methods, and unresolved questions. Artificial intelligence may help more people enter this inheritance, examine it, and contribute to it. Whether that opportunity becomes reality depends on evidence, institutional arrangements, responsible design, and the choices of people themselves.
 

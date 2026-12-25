@@ -51,7 +51,7 @@ The reference system includes more than facts. It includes expectations, criteri
 
 ![Conceptual overview of reference generation and growth](../figures/Fig-003-Self-Generation-and-Growth-of-Rational-References.png)
 
-*Figure reference: the repository's planned Fig-003 provides the general conceptual model.*
+*Figure reference: the repository's Fig-003 provides the general conceptual model.*
 
 ## 4. Six Responsibilities in an Ordinary Activity
 
@@ -185,6 +185,6 @@ The mission of an intelligent helper is not always to construct the bridge. Some
 - [ERRI-001 — Embodied Existence and the Necessity of Rational References](../papers/ERRI-001-Embodied-Existence-and-the-Necessity-of-Rational-References.md)
 - [ERRI-007 — Reference Intervention Intelligence](../papers/ERRI-007-Reference-Intervention-Intelligence.md)
 - [ERRI-011 — Artificial Intelligence and Human Re-Enlightenment](../papers/ERRI-011-Artificial-Intelligence-and-Human-Re-Enlightenment.md)
-- [SPEC-004 — AI-Assisted Reference Growth Evaluation](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) (planned)
-- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md) (planned)
-- Next example: [EX-002 — An Individual Who Must Make a Decision](EX-002-An-Individual-Who-Must-Make-a-Decision.md) (planned)
+- [SPEC-004 — AI-Assisted Reference Growth Evaluation](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) 
+- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md) 
+- Next example: [EX-002 — An Individual Who Must Make a Decision](EX-002-An-Individual-Who-Must-Make-a-Decision.md) 

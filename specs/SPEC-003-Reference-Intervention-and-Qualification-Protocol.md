@@ -275,7 +275,7 @@ Collect only the information required for the authorized purpose. Limit access t
 
 How should materiality be estimated under incomplete evidence? Which profile dimensions can be measured reliably across contexts? When is a local intervention preferable to a broader change? How can group governance preserve minority references without preventing timely cooperation? How can an AI system improve its intervention methods without treating engagement, agreement, or dependence as evidence of human growth?
 
-These questions connect to [ERRI-009](../papers/ERRI-009-Two-Ways-Reference-Residuals-and-Autonomous-Reference-Growth.md), [ERRI-012](../papers/ERRI-012-The-Mission-of-AI-and-the-Evolutionary-Freedom-of-Humanity.md), the planned [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md), and [Fig-007](../figures/Fig-007-Beneficial-and-Harmful-Reference-Interventions.png). The latter two and SPEC-004 are planned companion assets; their links are reserved for repository completion.
+These questions connect to [ERRI-009](../papers/ERRI-009-Two-Ways-Reference-Residuals-and-Autonomous-Reference-Growth.md), [ERRI-012](../papers/ERRI-012-The-Mission-of-AI-and-the-Evolutionary-Freedom-of-Humanity.md), the planned [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md), and [Fig-007](../figures/Fig-007-Beneficial-and-Harmful-Reference-Interventions.png). 
 
 ## 17. Closing principle
 

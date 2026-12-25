@@ -219,9 +219,9 @@ Human life adds a further responsibility: the freedom to reconsider what makes a
 -   [ERRI-005 --- Growing Individual and Collective Rational References](../papers/ERRI-005-Growing-Individual-and-Collective-Rational-References.md)
 -   [ERRI-009 --- Two-Ways Reference Residuals and Autonomous Reference Growth](../papers/ERRI-009-Two-Ways-Reference-Residuals-and-Autonomous-Reference-Growth.md)
 -   [ERRI-012 --- The Mission of AI and the Evolutionary Freedom of Humanity](../papers/ERRI-012-The-Mission-of-AI-and-the-Evolutionary-Freedom-of-Humanity.md)
--   [Fig-004 --- From Physical Motion to Human Intelligence](../figures/Fig-004-From-Physical-Motion-to-Human-Intelligence.png) (planned)
--   [SPEC-002 --- Two-Ways Reference Comparison and Residual Localization](../specs/SPEC-002-Two-Ways-Reference-Comparison-and-Residual-Localization.md) (planned)
--   [EX-004 --- A Team Growing Its Collective Reference](EX-004-A-Team-Growing-Its-Collective-Reference.md) (planned)
+-   [Fig-004 --- From Physical Motion to Human Intelligence](../figures/Fig-004-From-Physical-Motion-to-Human-Intelligence.png) 
+-   [SPEC-002 --- Two-Ways Reference Comparison and Residual Localization](../specs/SPEC-002-Two-Ways-Reference-Comparison-and-Residual-Localization.md) 
+-   [EX-004 --- A Team Growing Its Collective Reference](EX-004-A-Team-Growing-Its-Collective-Reference.md) 
 
 ------------------------------------------------------------------------
 

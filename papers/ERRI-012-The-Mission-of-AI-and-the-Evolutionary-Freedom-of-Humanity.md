@@ -233,10 +233,10 @@ The aspiration of ERRI is that intelligence should become not merely more powerf
 -   [ERRI-009 --- Two-Ways Reference Residuals and Autonomous Reference Growth](ERRI-009-Two-Ways-Reference-Residuals-and-Autonomous-Reference-Growth.md)
 -   [ERRI-010 --- The Dual Historical Advantages of Artificial Intelligence](ERRI-010-The-Dual-Historical-Advantages-of-Artificial-Intelligence.md)
 -   [ERRI-011 --- Artificial Intelligence and Human Re-Enlightenment](ERRI-011-Artificial-Intelligence-and-Human-Re-Enlightenment.md)
--   [Fig-010 --- AI Re-Enlightenment and Evolutionary Freedom](../figures/Fig-010-AI-Re-Enlightenment-and-Evolutionary-Freedom.png) (planned)
--   [SPEC-004 --- AI-Assisted Reference Growth Evaluation](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) (planned)
--   [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md) (planned)
--   [A Letter to the Reader](../A-LETTER-TO-THE-READER.md) (planned)
+-   [Fig-010 --- AI Re-Enlightenment and Evolutionary Freedom](../figures/Fig-010-AI-Re-Enlightenment-and-Evolutionary-Freedom.png) 
+-   [SPEC-004 --- AI-Assisted Reference Growth Evaluation](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) 
+-   [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md) 
+-   [A Letter to the Reader](../A-LETTER-TO-THE-READER.md) 
 
 ## Selected intellectual antecedents
 

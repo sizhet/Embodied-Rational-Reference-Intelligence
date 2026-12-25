@@ -89,7 +89,7 @@ The proposed architecture contains two distinguishable loops.
 
 ![Dual Historical Advantages of AI](../figures/Fig-009-Dual-Historical-Advantages-of-AI.png)
 
-*Figure 9. Proposed mutual reinforcement of productive capability and reference intelligence. The figure is a planned repository asset; the architecture is conceptual.*
+*Figure 9. Proposed mutual reinforcement of productive capability and reference intelligence.*
 
 The loops exchange resources and evidence. Productive activity supplies examples, failures, observations, and resources that may support learning. Reference growth supplies better task definitions, evaluation criteria, verification methods, and judgments about which activities deserve resources.
 
@@ -236,7 +236,7 @@ Record actual time and assistance exposure. An equal-time comparison and a natur
 
 Predefine primary outcomes, report uncertainty and attrition, and avoid claims of population-wide effects from a small pilot. Protect participant privacy and provide corrective feedback after testing. No experimental results are asserted in this paper.
 
-See the planned [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md) and [AI-assisted reference growth evaluation specification](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md).
+See [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md) and [AI-assisted reference growth evaluation specification](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md).
 
 ## 17. Historical opportunity and human re-enlightenment
 

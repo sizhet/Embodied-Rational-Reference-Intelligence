@@ -292,8 +292,6 @@ Open questions include how to choose node granularity, how to qualify uncertain 
 - [SPEC-004 — AI-Assisted Reference Growth Evaluation](SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Planned companion assets may not yet exist during repository assembly.
-
 ---
 
 *Represent references so that they can be examined, inherited under qualified conditions, and grown without surrendering the subject's freedom to revise them.*

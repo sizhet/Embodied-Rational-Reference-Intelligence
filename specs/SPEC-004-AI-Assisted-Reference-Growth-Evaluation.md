@@ -267,7 +267,7 @@ Important residuals include rubric reliability across cultures and languages, me
 
 The evaluation should itself remain an evolving method asset. Researchers are invited to publish negative results, alternative rubrics, small reproducible task families, and evidence of where the proposed distinctions fail.
 
-Related assets: [SPEC-001](SPEC-001-Embodied-Reference-System-Model.md), [SPEC-002](SPEC-002-Two-Ways-Reference-Comparison-and-Residual-Localization.md), [SPEC-003](SPEC-003-Reference-Intervention-and-Qualification-Protocol.md), [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md), and [open residuals](../research/OPEN-RESIDUALS-AND-RELAY.md). Research links refer to planned repository assets.
+Related assets: [SPEC-001](SPEC-001-Embodied-Reference-System-Model.md), [SPEC-002](SPEC-002-Two-Ways-Reference-Comparison-and-Residual-Localization.md), [SPEC-003](SPEC-003-Reference-Intervention-and-Qualification-Protocol.md), [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md), and [open residuals](../research/OPEN-RESIDUALS-AND-RELAY.md). 
 
 ## 16. Closing principle
 

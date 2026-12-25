@@ -69,7 +69,7 @@ ERRI uses **human re-enlightenment** to describe a normative aspiration: broader
 
 ## 5. Research assets
 
-The planned v0.1.0 inventory comprises 56 assets, excluding the locally supplied LICENSE:
+The v0.1.0 inventory comprises 56 assets, excluding the locally supplied LICENSE:
 
 | Asset family                    |  Count | Responsibility                                                 |
 |---------------------------------|-------:|----------------------------------------------------------------|

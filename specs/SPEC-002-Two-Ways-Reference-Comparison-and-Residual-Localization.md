@@ -274,7 +274,7 @@ Potential hypotheses are that directional comparison improves material residual 
 - [Fig-008 — Two-Ways Reference Residuals and Autonomous Growth](../figures/Fig-008-Two-Ways-Reference-Residuals-and-Autonomous-Growth.png)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Links to later assets are planned repository-relative paths. Open research directions include learned perspective mappings, incremental differential maintenance, uncertainty-aware scoring trees, and joint discovery beyond existing reference structures. These are relay opportunities rather than mandatory v0.1.0 features.
+Links to later assets are repository-relative paths. Open research directions include learned perspective mappings, incremental differential maintenance, uncertainty-aware scoring trees, and joint discovery beyond existing reference structures. These are relay opportunities rather than mandatory v0.1.0 features.
 
 ## 17. Closing principle
 

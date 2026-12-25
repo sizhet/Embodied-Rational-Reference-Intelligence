@@ -289,8 +289,6 @@ Related repository assets:
 - [Baselines and Related Thoughts](../research/BASELINES-AND-RELATED-THOUGHTS.md)
 - [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-Links to later assets are planned repository-relative links and may remain unresolved until those assets are created.
-
 ## 17. Conclusion
 
 One of civilization's remarkable capabilities is that an individual can begin learning from intelligence generated long before that individual's birth.

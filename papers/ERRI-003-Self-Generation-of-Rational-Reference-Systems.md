@@ -240,4 +240,4 @@ AI can participate in this process without becoming its unquestionable authority
 
 Relevant intellectual precedents include Herbert A. Simon, *A Behavioral Model of Rational Choice* (1955); John Dewey, *Experience and Education* (1938); and Edwin Hutchins, *Cognition in the Wild* (1995). These offer related perspectives on bounded choice, experiential learning, and distributed cognition. The proposed ERRI architecture and SI operators are not attributed to these authors.
 
-*Research relay note: Relative links to planned ERRI assets are intentionally reserved for completion of the v0.1.0 repository. The structural expressions, operators, examples, and experimental designs are proposed research assets, not claims of completed implementation or empirical validation.*
+*Research relay note: Relative links to ERRI assets are intentionally reserved for completion of the v0.1.0 repository. The structural expressions, operators, examples, and experimental designs are proposed research assets, not claims of completed implementation or empirical validation.*

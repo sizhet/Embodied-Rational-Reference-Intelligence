@@ -224,7 +224,7 @@ This example invites educators, AI product designers, managers, and learners to 
 
 Possible extensions include adaptive tutoring, user-controlled assistance modes, lightweight method notebooks, delayed transfer evaluation, and team-level method inheritance. A useful design should preserve the option to request direct help, question the assistant, consult alternative sources, and decline unnecessary instruction.
 
-Related planned assets:
+Related assets:
 
 -   [ERRI-011 --- Artificial Intelligence and Human Re-Enlightenment](../papers/ERRI-011-Artificial-Intelligence-and-Human-Re-Enlightenment.md)
 -   [ERRI-012 --- The Mission of AI and the Evolutionary Freedom of Humanity](../papers/ERRI-012-The-Mission-of-AI-and-the-Evolutionary-Freedom-of-Humanity.md)

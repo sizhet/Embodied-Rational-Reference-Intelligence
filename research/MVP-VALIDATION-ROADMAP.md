@@ -245,7 +245,7 @@ Keep exploratory results separate from confirmatory results. Record software and
 
 The six MVPs do not establish that ERRI is superior to existing methods, nor that AI inevitably produces human re-enlightenment. They provide concrete ways to investigate selected mechanisms that might make reference intelligence growth more accessible. Longitudinal, cross-cultural and institutional studies would be necessary before drawing broader conclusions.
 
-Future contributors are invited to simplify the proposed structures, identify conditions under which existing methods outperform them, and develop new methods where genuine residuals remain. The companion [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md) is the planned destination for unresolved questions and extensions. Repository links are intended relative paths and should be checked before release.
+Future contributors are invited to simplify the proposed structures, identify conditions under which existing methods outperform them, and develop new methods where genuine residuals remain. The companion [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md) is the destination for unresolved questions and extensions. Repository links are intended relative paths and should be checked before release.
 
 *Begin with a small intelligence responsibility, verify what it contributes, preserve what can be inherited, and leave the next researcher a lower threshold from which to grow.*
 

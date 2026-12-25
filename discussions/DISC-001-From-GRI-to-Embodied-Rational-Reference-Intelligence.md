@@ -147,7 +147,7 @@ This sequence is a candidate method asset. Its usefulness and transferability re
 
 Can the six responsibilities be operationalized without excessive annotation cost? When does bidirectional comparison outperform simpler methods? How should value differences be preserved while enabling collective action? Can AI assistance improve delayed transfer under fair comparisons with established tutoring methods? Under what institutional conditions do productivity gains expand developmental opportunities rather than concentrate them?
 
-These questions connect to the [claims and hypotheses](../research/CLAIMS-AND-TESTABLE-HYPOTHESES.md), [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md), and [open residuals](../research/OPEN-RESIDUALS-AND-RELAY.md). The proposed architecture and its comparative advantages have not yet been established through implementation or controlled experiments. The relative links refer to planned repository assets and should be checked at release.
+These questions connect to the [claims and hypotheses](../research/CLAIMS-AND-TESTABLE-HYPOTHESES.md), [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md), and [open residuals](../research/OPEN-RESIDUALS-AND-RELAY.md). The proposed architecture and its comparative advantages have not yet been established through implementation or controlled experiments. 
 
 ## 14. Christmas Eve reflection
 

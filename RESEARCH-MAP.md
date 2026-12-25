@@ -157,7 +157,7 @@ GRI is the immediate conceptual precursor. The other topics offer candidate stru
 | [Fig-009](figures/Fig-009-Dual-Historical-Advantages-of-AI.png)                   | 010: dual historical opportunities    |
 | [Fig-010](figures/Fig-010-AI-Re-Enlightenment-and-Evolutionary-Freedom.png)       | 011–012: re-enlightenment and freedom |
 
-Figures are conceptual illustrations. Where a visual simplification conflicts with a specification, the qualified textual definition takes precedence. See the planned [Figure Index](FIGURE-INDEX.md).
+Figures are conceptual illustrations. Where a visual simplification conflicts with a specification, the qualified textual definition takes precedence. See [Figure Index](FIGURE-INDEX.md).
 
 ## 11. Intellectual lineage and open growth
 
@@ -189,7 +189,7 @@ Before release, check all relative paths, terminology, figure labels and citatio
 
 ## 13. Root navigation and release boundary
 
-Start with [README](README.md), [Abstract](ABSTRACT.md), [Executive Summary](EXECUTIVE-SUMMARY.md), [Letter](A-LETTER-TO-THE-READER.md) or [Quickstart](QUICKSTART.md). The planned [Glossary](GLOSSARY.md), [Figure Index](FIGURE-INDEX.md) and [Relay Invitation](RELAY-INVITATION.md) provide additional navigation. Release metadata, citation and the ResearchGate overview are separate publication assets. This map does not assert that a DOI has been registered or that all planned assets have been independently checked.
+Start with [README](README.md), [Abstract](ABSTRACT.md), [Executive Summary](EXECUTIVE-SUMMARY.md), [Letter](A-LETTER-TO-THE-READER.md) or [Quickstart](QUICKSTART.md). [Glossary](GLOSSARY.md), [Figure Index](FIGURE-INDEX.md) and [Relay Invitation](RELAY-INVITATION.md) provide additional navigation. Release metadata, citation and the ResearchGate overview are separate publication assets. This map does not assert that a DOI has been registered or that all planned assets have been independently checked.
 
 ## 14. Closing perspective
 

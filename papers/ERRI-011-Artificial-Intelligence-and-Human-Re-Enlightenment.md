@@ -211,10 +211,10 @@ Re-enlightenment, in the ERRI sense, is not the installation of a universal refe
 - [ERRI-008 — Beneficial and Harmful Reference Interventions](ERRI-008-Beneficial-and-Harmful-Reference-Interventions.md)
 - [ERRI-009 — Two-Ways Reference Residuals and Autonomous Reference Growth](ERRI-009-Two-Ways-Reference-Residuals-and-Autonomous-Reference-Growth.md)
 - [ERRI-010 — The Dual Historical Advantages of Artificial Intelligence](ERRI-010-The-Dual-Historical-Advantages-of-Artificial-Intelligence.md)
-- [ERRI-012 — The Mission of AI and the Evolutionary Freedom of Humanity](ERRI-012-The-Mission-of-AI-and-the-Evolutionary-Freedom-of-Humanity.md) (planned)
-- [Fig-010 — AI Re-Enlightenment and Evolutionary Freedom](../figures/Fig-010-AI-Re-Enlightenment-and-Evolutionary-Freedom.png) (planned)
-- [SPEC-004 — AI-Assisted Reference Growth Evaluation](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) (planned)
-- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md) (planned)
+- [ERRI-012 — The Mission of AI and the Evolutionary Freedom of Humanity](ERRI-012-The-Mission-of-AI-and-the-Evolutionary-Freedom-of-Humanity.md) 
+- [Fig-010 — AI Re-Enlightenment and Evolutionary Freedom](../figures/Fig-010-AI-Re-Enlightenment-and-Evolutionary-Freedom.png) 
+- [SPEC-004 — AI-Assisted Reference Growth Evaluation](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) 
+- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md) 
 
 ## Selected intellectual antecedents
 

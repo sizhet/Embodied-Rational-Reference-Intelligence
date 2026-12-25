@@ -78,7 +78,7 @@ A single message may affect several responsibilities. For example, a misleading 
 
 ![Reference intervention overview](../figures/Fig-007-Beneficial-and-Harmful-Reference-Interventions.png)
 
-*Figure 7. Planned conceptual illustration of intervention mechanisms, qualification, and developmental consequences.*
+*Figure 7. Conceptual illustration of intervention mechanisms, qualification, and developmental consequences.*
 
 ## 5. A reference intervention qualification profile
 
@@ -217,7 +217,7 @@ Primary outcomes are evidence discrimination and delayed transfer to new claims 
 
 An additional assisted-performance measure can distinguish task completion from retained intelligence. The design should include informed consent, minimal data collection, and debriefing. Sample size and analysis plans require further specification based on pilot variability and the intended effect size.
 
-This experiment is a proposed MVP, not a report of completed research. See the planned [qualification protocol](../specs/SPEC-003-Reference-Intervention-and-Qualification-Protocol.md), [growth evaluation specification](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md), and [validation roadmap](../research/MVP-VALIDATION-ROADMAP.md).
+This experiment is a proposed MVP, not a report of completed research. See [qualification protocol](../specs/SPEC-003-Reference-Intervention-and-Qualification-Protocol.md), [growth evaluation specification](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md), and [validation roadmap](../research/MVP-VALIDATION-ROADMAP.md).
 
 ## 15. Boundaries and open residuals
 

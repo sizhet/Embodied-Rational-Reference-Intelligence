@@ -2,7 +2,7 @@
 
 **Self-Generation, Growth, Intervention, and the Mission of Artificial Intelligence in Individual and Collective Intelligence Evolution**
 
-Research release: v0.1.0 (planned) · December 24, 2026
+Research release: v0.1.0 · December 24, 2026
 
 > Intelligence should not become a privilege that separates those who possess it from those who do not. It should become a growing capability that enables more individuals and communities to understand, act, cooperate, and evolve. The mission of AI is not merely to make intelligence more powerful, but to make the growth of intelligence more accessible.
 
@@ -205,7 +205,7 @@ See [Quickstart](QUICKSTART.md), [Research map](RESEARCH-MAP.md), [Glossary](GLO
 
 ## 12. Research assets
 
-The v0.1.0 release plan comprises 45 text assets, ten figures and one ResearchGate overview PDF, excluding the license. The following links describe the planned repository layout; check them against the final release tree.
+The v0.1.0 release plan comprises 45 text assets, ten figures and one ResearchGate overview PDF, excluding the license. The following links describe the repository layout; check them against the final release tree.
 
 ### Papers — twelve core studies
 

@@ -129,7 +129,7 @@ A residual may indicate missing knowledge, factual error, contextual mismatch, d
 
 Consequently, an intervention should begin with residual qualification rather than residual elimination. The initiator may learn from the recipient. Both may discover that a shared reference needs revision. Some differences should remain as qualified local alternatives.
 
-The detailed comparison procedure is reserved for [ERRI-009](ERRI-009-Two-Ways-Reference-Residuals-and-Autonomous-Reference-Growth.md) and the planned SPEC-002.
+The detailed comparison procedure is reserved for [ERRI-009](ERRI-009-Two-Ways-Reference-Residuals-and-Autonomous-Reference-Growth.md) and SPEC-002.
 
 ## 7. Residual-driven intervention and differential organization
 
@@ -232,11 +232,9 @@ RII overlaps with educational scaffolding, formative assessment, metacognition, 
 
 Open questions include how to observe tacit references without intrusive inference, how to qualify perspective translation, how to measure retained competence across developmental stages, how to detect cumulative harmful interventions, and how to allocate responsibility when multiple human and AI participants contribute to a reference change.
 
-The planned [SPEC-003](../specs/SPEC-003-Reference-Intervention-and-Qualification-Protocol.md) will provide an initial engineering protocol. The planned [SPEC-004](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) will develop evaluation responsibilities. Figure 007 is intended to accompany the distinction between beneficial and harmful interventions:
+[SPEC-003](../specs/SPEC-003-Reference-Intervention-and-Qualification-Protocol.md) will provide an initial engineering protocol. [SPEC-004](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) will develop evaluation responsibilities. Figure 007 is intended to accompany the distinction between beneficial and harmful interventions:
 
 ![Beneficial and harmful reference interventions](../figures/Fig-007-Beneficial-and-Harmful-Reference-Interventions.png)
-
-These companion assets are planned for this release; their links are reserved pending generation.
 
 ## 16. Conclusion
 

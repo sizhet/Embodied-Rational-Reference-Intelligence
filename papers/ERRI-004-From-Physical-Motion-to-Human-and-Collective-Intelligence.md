@@ -70,9 +70,9 @@ The important distinction is between correcting motion within a reference and ch
 
 These levels are proposed functional distinctions, not a claim that every physical system implements them. A system may delegate some levels to designers or external services.
 
-![Physical and social reference intelligence — planned figure](../figures/Fig-004-From-Physical-Motion-to-Human-Intelligence.png)
+![Physical and social reference intelligence](../figures/Fig-004-From-Physical-Motion-to-Human-Intelligence.png)
 
-*Figure 4 (planned). Shared functional structures and domain-specific boundaries between physical motion and human or collective intelligence.*
+*Figure 4. Shared functional structures and domain-specific boundaries between physical motion and human or collective intelligence.*
 
 ## 4. Human motion in a broader sense
 
@@ -313,9 +313,9 @@ A mature reference intelligence framework should enable a subject not only to mo
 ## Research relay and navigation
 
 - Previous: [ERRI-003 — Self-Generation of Rational Reference Systems](ERRI-003-Self-Generation-of-Rational-Reference-Systems.md)
-- Next (planned): [ERRI-005 — Growing Individual and Collective Rational References](ERRI-005-Growing-Individual-and-Collective-Rational-References.md)
-- Companion example (planned): [EX-003 — From Navigation to Human Life](../examples/EX-003-From-Navigation-to-Human-Life.md)
-- Engineering interface (planned): [SPEC-002 — Two-Ways Reference Comparison and Residual Localization](../specs/SPEC-002-Two-Ways-Reference-Comparison-and-Residual-Localization.md)
-- Open research (planned): [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
+- Next: [ERRI-005 — Growing Individual and Collective Rational References](ERRI-005-Growing-Individual-and-Collective-Rational-References.md)
+- Companion example: [EX-003 — From Navigation to Human Life](../examples/EX-003-From-Navigation-to-Human-Life.md)
+- Engineering interface: [SPEC-002 — Two-Ways Reference Comparison and Residual Localization](../specs/SPEC-002-Two-Ways-Reference-Comparison-and-Residual-Localization.md)
+- Open research: [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
 *From shared structures, inherit intelligence. From residual differences, grow intelligence.*

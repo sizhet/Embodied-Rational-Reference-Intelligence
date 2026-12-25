@@ -66,7 +66,7 @@ This document records the evolution of the ERRI research assets, their conceptua
 
 The initial release plan contains 45 textual assets, 10 figures, and one ResearchGate overview PDF (56 assets, excluding the locally supplied LICENSE). This is the target inventory, not an assertion that every file has been inspected or published.
 
-| Asset family                     | Planned count | Responsibility                                           |
+| Asset family                     | Count | Responsibility                                           |
 |----------------------------------|--------------:|----------------------------------------------------------|
 | Papers                           |            12 | Foundations, growth, intervention, AI mission            |
 | Examples                         |             6 | Accessible illustrative scenarios                        |

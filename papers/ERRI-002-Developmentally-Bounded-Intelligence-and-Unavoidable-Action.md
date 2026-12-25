@@ -274,4 +274,4 @@ AI may contribute to this process by reducing barriers to knowledge, method acqu
 
 Relevant intellectual precedents include Herbert A. Simon, *A Behavioral Model of Rational Choice* (1955), and John Dewey, *Experience and Education* (1938). These provide established perspectives on bounded decision-making and experience-based learning; the ERRI framework proposed here is not attributed to those authors.
 
-*Research relay note: Relative links to planned ERRI assets are intentionally reserved for completion of the v0.1.0 repository. The conceptual operators, propositions, and evaluation designs in this paper are proposed research assets, not claims of completed implementation or empirical validation.*
+*Research relay note: Relative links to ERRI assets are intentionally reserved for completion of the v0.1.0 repository. The conceptual operators, propositions, and evaluation designs in this paper are proposed research assets, not claims of completed implementation or empirical validation.*

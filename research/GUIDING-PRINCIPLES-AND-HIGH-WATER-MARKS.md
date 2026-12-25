@@ -203,7 +203,7 @@ Relevant intellectual traditions include Herbert Simon’s bounded rationality, 
 
 ## 11. Engineering inheritance and repository navigation
 
-The following relative paths refer to the planned v0.1.0 repository organization. Their presence in this document does not certify that every asset has been published.
+The following relative paths refer to the v0.1.0 repository organization. Their presence in this document does not certify that every asset has been published.
 
 - [SPEC-001 — Embodied Reference System Model](../specs/SPEC-001-Embodied-Reference-System-Model.md): representation and lifecycle.
 - [SPEC-002 — Two-Ways Reference Comparison and Residual Localization](../specs/SPEC-002-Two-Ways-Reference-Comparison-and-Residual-Localization.md): comparison and local growth.

@@ -144,7 +144,7 @@ The following entry points are intentionally small. They are alternatives, not a
 
 A minimal contribution can record the question, context, proposed change, evidence, limitations and next open residual. When possible, identify the source version and provide a reproducible example. Do not include personal information without appropriate permission.
 
-The planned companion documents are [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md), [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md), [Claims and Testable Hypotheses](../research/CLAIMS-AND-TESTABLE-HYPOTHESES.md), and [Relay Invitation](../RELAY-INVITATION.md). Repository-relative links should be checked before release.
+The companion documents are [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md), [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md), [Claims and Testable Hypotheses](../research/CLAIMS-AND-TESTABLE-HYPOTHESES.md), and [Relay Invitation](../RELAY-INVITATION.md). Repository-relative links should be checked before release.
 
 ## 12. A Christmas Eve dedication
 

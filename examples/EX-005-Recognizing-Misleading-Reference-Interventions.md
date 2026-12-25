@@ -189,9 +189,9 @@ Readers are invited to contribute counterexamples, alternative evaluation method
 -   [ERRI-008 --- Beneficial and Harmful Reference Interventions](../papers/ERRI-008-Beneficial-and-Harmful-Reference-Interventions.md)
 -   [ERRI-009 --- Two-Ways Reference Residuals and Autonomous Reference Growth](../papers/ERRI-009-Two-Ways-Reference-Residuals-and-Autonomous-Reference-Growth.md)
 -   [ERRI-011 --- Artificial Intelligence and Human Re-Enlightenment](../papers/ERRI-011-Artificial-Intelligence-and-Human-Re-Enlightenment.md)
--   [SPEC-003 --- Reference Intervention and Qualification Protocol](../specs/SPEC-003-Reference-Intervention-and-Qualification-Protocol.md) (planned)
--   [SPEC-004 --- AI-Assisted Reference Growth Evaluation](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) (planned)
--   [Fig-007 --- Beneficial and Harmful Reference Interventions](../figures/Fig-007-Beneficial-and-Harmful-Reference-Interventions.png) (planned)
+-   [SPEC-003 --- Reference Intervention and Qualification Protocol](../specs/SPEC-003-Reference-Intervention-and-Qualification-Protocol.md)
+-   [SPEC-004 --- AI-Assisted Reference Growth Evaluation](../specs/SPEC-004-AI-Assisted-Reference-Growth-Evaluation.md) 
+-   [Fig-007 --- Beneficial and Harmful Reference Interventions](../figures/Fig-007-Beneficial-and-Harmful-Reference-Interventions.png) 
 
 ## 14. Closing reflection
 

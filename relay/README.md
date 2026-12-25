@@ -189,7 +189,7 @@ The aspiration of ERRI is not a single reference system for humanity. It is a ri
 
 When reusing a contribution, identify its author or source, version, evidence status and applicable license. Consult the repository’s actual license before redistribution; openness of research questions does not override third-party rights, confidentiality or participant consent.
 
-Start with the [research map](../RESEARCH-MAP.md) or [quickstart](../QUICKSTART.md) if you are new to the project. Consult the [guiding principles](../research/GUIDING-PRINCIPLES-AND-HIGH-WATER-MARKS.md) for the current proposed research boundaries. Relative links refer to the planned v0.1.0 repository layout and should be checked before release.
+Start with the [research map](../RESEARCH-MAP.md) or [quickstart](../QUICKSTART.md) if you are new to the project. Consult the [guiding principles](../research/GUIDING-PRINCIPLES-AND-HIGH-WATER-MARKS.md) for the current proposed research boundaries. Relative links refer to the v0.1.0 repository layout and should be checked before release.
 
 *Share what has grown. Expose what remains unresolved. Lower the threshold for the next contribution without lowering the standard of its qualification.*
 
