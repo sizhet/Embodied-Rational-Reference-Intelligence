@@ -8,7 +8,7 @@
 
 ## 1. Purpose and reading paths
 
-This atlas connects ten figure assets to the research responsibilities of ERRI. It is intended for independent reading, teaching, research navigation and open research relay. The figures are conceptual illustrations, not experimental results. Their descriptions below state the intended interpretation; they are not a certification of the rendered images.
+This atlas connects eleven figure assets (Fig-000 and Fig-001–010) to the research responsibilities of ERRI. It is intended for independent reading, teaching, research navigation and open research relay. The figures are conceptual illustrations, not experimental results. Their descriptions below state the intended interpretation; they are not a certification of the rendered images.
 
 - **General readers:** Figures 001, 002, 006, 009 and 010, alongside [A Letter to the Reader](A-LETTER-TO-THE-READER.md).
 - **Education and collective intelligence:** Figures 003, 005, 006, 007 and 010, alongside [Executive Summary](EXECUTIVE-SUMMARY.md).
@@ -18,6 +18,7 @@ This atlas connects ten figure assets to the research responsibilities of ERRI. 
 
 | Figure              | Theme                                              | Primary research responsibility |
 |---------------------|----------------------------------------------------|---------------------------------|
+| [Fig-000](#fig-000) | ERRI at a Glance | Reader-oriented relationship map |
 | [Fig-001](#fig-001) | ERRI Overview                                      | Overall synthesis               |
 | [Fig-002](#fig-002) | Embodied Existence and Unavoidable Action          | Foundational motivation         |
 | [Fig-003](#fig-003) | Self-Generation and Growth of Rational References  | Reference generation and growth |
@@ -30,6 +31,20 @@ This atlas connects ten figure assets to the research responsibilities of ERRI. 
 | [Fig-010](#fig-010) | AI, Re-Enlightenment and Evolutionary Freedom      | Agency and future opportunity   |
 
 ## 3. Figure-by-figure reading guide
+
+### Fig-000
+
+**ERRI at a Glance**
+
+![ERRI at a glance: embodied existence, developmental limits, unavoidable action, self-generated rational references, reference growth and intervention, AI’s dual historical opportunities and human re-enlightenment](figures/Fig-000-ERRI-at-a-Glance.png)
+
+**Asset:** `figures/Fig-000-ERRI-at-a-Glance.png`
+
+**Core idea.** A compact, English-language reader map based on the originating bilingual concept diagram. It introduces the subjects, conditions, reference generation and intervention, and AI’s two potential historical contributions.
+
+**Reader question.** Where can I contribute to the growth of my own or others' references?
+
+**Evidence boundary.** Conceptual relationships and a conditional normative aspiration; arrows do not assert a universal causal law or guarantee historical progress.
 
 ### Fig-001
 
@@ -50,7 +65,7 @@ This atlas connects ten figure assets to the research responsibilities of ERRI. 
 
 **Reader question.** What is the difference between receiving intelligence and growing one’s own intelligence?
 
-**Evidence boundary.** Conceptual synthesis; the canonical six responsibilities must be checked against the figure labels.
+**Evidence boundary.** Conceptual synthesis; the corrected overview uses the six canonical reference responsibilities.
 
 ### Fig-002
 
@@ -113,7 +128,7 @@ This atlas connects ten figure assets to the research responsibilities of ERRI. 
 
 **Reader question.** Where does the analogy between navigation and human life stop working?
 
-**Evidence boundary.** Structural analogy, not proof that physical and social systems obey identical laws.
+**Evidence boundary.** Structural analogy, not proof that physical and social systems obey identical laws. Physical prediction and feedback are not always deterministic or fully observable; the diagram presents simplified examples.
 
 ### Fig-005
 
@@ -155,7 +170,7 @@ This atlas connects ten figure assets to the research responsibilities of ERRI. 
 
 **Reader question.** Which inherited reference has helped you develop a capability of your own?
 
-**Evidence boundary.** Interpretive historical perspective; not a complete or inevitable account of civilization.
+**Evidence boundary.** Interpretive historical perspective; not a complete or inevitable account of civilization. Historical periods are approximate and overlapping; the sequence is not a historical chronology or universal developmental ladder.
 
 ### Fig-007
 
@@ -176,7 +191,7 @@ This atlas connects ten figure assets to the research responsibilities of ERRI. 
 
 **Reader question.** Does an intervention improve your ability to evaluate future claims independently?
 
-**Evidence boundary.** Proposed qualification framework; intervention categories alone do not establish benefit or harm.
+**Evidence boundary.** Proposed qualification framework; intervention categories alone do not establish benefit or harm. The two illustrated paths represent potential outcomes, not an exhaustive classification of interventions. See SPEC-003 for four families and eight qualification dimensions.
 
 ### Fig-008
 
@@ -197,7 +212,7 @@ This atlas connects ten figure assets to the research responsibilities of ERRI. 
 
 **Reader question.** What could each participant learn from the other, and what should remain unresolved?
 
-**Evidence boundary.** Proposed algorithmic mechanism; reconcile residual labels and any numerical illustration with SPEC-002 before release.
+**Evidence boundary.** Proposed algorithmic mechanism; the corrected overview uses SPEC-002 comparison categories; directional anchoring is not ordinary set subtraction.
 
 ### Fig-009
 
@@ -218,7 +233,7 @@ This atlas connects ten figure assets to the research responsibilities of ERRI. 
 
 **Reader question.** Did AI help you finish a task, learn a transferable method, or both?
 
-**Evidence boundary.** Empirical hypothesis; check MET expansion and avoid interpreting arrows as established causal effects.
+**Evidence boundary.** Empirical hypothesis; MET is Method Evolution and Transfer; dashed arrows express a potential relationship, not an established causal effect.
 
 ### Fig-010
 
@@ -239,7 +254,7 @@ This atlas connects ten figure assets to the research responsibilities of ERRI. 
 
 **Reader question.** How can AI expand the freedom to learn without becoming an unquestionable authority?
 
-**Evidence boundary.** Normative vision and conditional research hypothesis, not a historical prediction.
+**Evidence boundary.** Normative vision and conditional research hypothesis, not a historical prediction. The corrected figure explicitly includes the competing risks.
 
 ## 4. Canonical terminology and visual interpretation
 
@@ -266,12 +281,13 @@ These are proposed experiments, not completed validations. No arrow or visual gr
 
 ## 6. Release qualification checklist
 
-- [ ] Confirm all ten exact filenames and relative image paths in the final repository.
+- [ ] Confirm all eleven exact filenames and relative image paths in the final repository.
 - [ ] Inspect each actual PNG for legibility, cropping, spelling and semantic consistency.
-- [ ] Reconcile Fig-001 with the canonical six reference responsibilities; regenerate if necessary.
-- [ ] Reconcile Fig-008 with the canonical residual taxonomy and verify any numerical example; regenerate if necessary.
-- [ ] Check Fig-009 for the full and correct expansion of MET.
-- [ ] Review Fig-010 and other historical diagrams for shortened terms or wording that implies inevitable progress.
+- [x] Reconcile Fig-001 with the canonical six reference responsibilities in the corrected candidate.
+- [x] Reconcile Fig-008 with the canonical residual taxonomy; no illustrative numeric claims retained.
+- [x] Confirm Fig-009 uses the full and correct expansion of MET.
+- [x] Regenerate Fig-010 with explicitly conditional pathways.
+- [ ] Review historical chronology in Fig-006 and simplified physical comparison in Fig-004; read as illustrative, not universal.
 - [ ] Verify that figures distinguish conceptual relationships, hypotheses and normative aspirations from observed results.
 - [ ] Check consistent visual dimensions and target file size below 300 KB per image without sacrificing readability.
 - [ ] Verify figure references in papers, root documents and the ResearchGate overview PDF.
